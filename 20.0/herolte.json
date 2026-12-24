@@ -1,12 +1,12 @@
 {
   "response": [
     {
-      "datetime": "1795365511",
-      "filename": "lineage-20.0-20261122-UNOFFICIAL-herolte.zip",
-      "id": "618b2521212273facbf5badea766ce957989936cdde944c86f2e2414fc63941b",
+      "datetime": "1798068340",
+      "filename": "lineage-20.0-20261224-UNOFFICIAL-herolte.zip",
+      "id": "289dffb6810e8bf12e3adf480d535c63154bf6722ce3ea46e59849c5ef72820b",
       "romtype": "UNOFFICIAL",
-      "size": "780825033",
-      "url": "https://github.com/Oudoum/android_ota_provider/releases/download/herolte_lineage-20.0_1795365511/lineage-20.0-20261122-UNOFFICIAL-herolte.zip",
+      "size": "782358985",
+      "url": "https://github.com/Oudoum/android_ota_provider/releases/download/herolte_lineage-20.0_1798068340/lineage-20.0-20261224-UNOFFICIAL-herolte.zip",
       "version": "20.0"
     }
   ]
